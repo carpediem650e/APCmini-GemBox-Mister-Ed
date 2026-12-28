@@ -1,0 +1,12 @@
+Bonjour à tous,
+Voici APC GemBox Live 3.0 pour Windows, une station autonome de lancement de clips, looper et éditeur audio pensée pour le contrôleur Akai APC mini MK2 (et utilisable aussi entièrement à la souris et au clavier).
+Installation en 2 étapes
+1. Décompressez tout le contenu de APC_GemBox_Live_v3.0_Windows.zip dans un dossier de votre choix (gardez bien le dossier _internal à côté de APC GemBox Live.exe).
+2. Lancez APC GemBox Live.exe, sélectionnez votre pilote audio dans la barre supérieure (ASIO recommandé, ou ASIO4ALL) et glissez vos fichiers audio sur les pads.
+Ce qui arrive dans la 3.0
+• BPM et Warp par scène (SCENE 1..8, pages A à D) : chaque scène mémorise son propre tempo et le transmet automatiquement au lancement manuel, au contrôleur MK2 et aux enchaînements automatiques (Follow Actions).
+• Clip Workbench : blanchiment de zone (Shift + 3 clics), stretch sur-place sans décaler la suite (Alt + 3 clics), déplacement de bloc avec origine estompée (Ctrl + 3 clics), fades directionnels (Ctrl+Shift + 2 clics), calage exact 1M..16M et bouton Lissage anti-clics.
+• Undo / Redo ciblé par pad (Ctrl+Z / Ctrl+Y) et Tap Tempo SHIFT sécurisé sur 4 frappes consécutives.
+• Extraction des 4 stems IA (Demucs) en arrière-plan sans fenêtre console (nécessite Python installé uniquement si vous utilisez cette option).
+Un fichier LISEZMOI_BIENVENUE.txt et le README.md complet sont inclus dans le dossier. Bonnes sessions et n'hésitez pas à me faire vos retours !
+Dis-moi si APC_GemBox_Live_v3.0_Windows.zip s'est bien généré avec sa taille affichée en Mo.
