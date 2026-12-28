@@ -6,7 +6,7 @@ Assistant en chef  : Gemini
 
 # 🎹 APC GemBox Live — Clip Launcher, Looper & DJ Player
 
-> **Version 3.0** • Station autonome dédiée au contrôleur **Akai APC mini MK2**
+> **Version 3.1** • Station autonome dédiée au contrôleur **Akai APC mini MK2**
 > Conçue et développée par **Mister Ed ©** & son assistant en chef **Gemini** 🎛️
 
 **APC GemBox Live** transforme votre **Akai APC mini MK2** en une station complète de lancement de clips multi-pages (256 pads), d'édition audio, de bouclage temps réel, de warping rythmique, de synchronisation MIDI et de mixage DJ, prête à l'emploi en live comme en studio.
@@ -151,7 +151,7 @@ Conçu, imaginé et développé avec passion par **Mister Ed ©** et son assista
 - **Bouton `Lissage`** : détection locale des sauts/clics par dérivée seconde (`np.diff` d'ordre 2, seuil adaptatif sur médiane glissante) et gommage ponctuel par interpolation cubique d'Hermite sans écrêtage ni filtrage global.
 - Annulation interne (`Ctrl+Z` dans la fenêtre), annulation d'opération en cours au 1er appui sur **`Échap`** (fermeture au 2e appui uniquement) et sauvegarde dans `APCmini_undo` lors de la validation sur le pad.
 
-## 🔄 Mise à jour 3.0 — BPM par scène, Warp rattaché, contrôles MIDI étendus & fiabilisation
+## 🔄 Mise à jour 3.1 — BPM par scène, Warp rattaché, contrôles MIDI étendus & fiabilisation
 
 ### BPM par scène (`(page, scene)`)
 - Chaque rangée `SCENE 1`..`SCENE 8` (pages `A`, `B`, `C`, `D`) embarque son propre `Spinbox` BPM (`40..240`, initialisé au BPM maître) et est sauvegardée dans les presets (`scene_bpms`).
